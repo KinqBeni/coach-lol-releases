@@ -1,6 +1,6 @@
 # Coach LoL
 
-Última versión: **2.11.0**
+Última versión: **3.0.0**
 
 ## Descargar
 
@@ -9,7 +9,7 @@
 Este enlace no cambia: siempre baja la última versión. Guárdalo o compártelo tal cual.
 
 El instalador pesa 1–3 MB y baja el resto mientras instala. Sin buena conexión, usa el completo:
-[CoachLoL-Setup-offline-2.11.0.exe](https://github.com/KinqBeni/coach-lol-releases/releases/download/v2.11.0/CoachLoL-Setup-offline-2.11.0.exe).
+[CoachLoL-Setup-offline-3.0.0.exe](https://github.com/KinqBeni/coach-lol-releases/releases/download/v3.0.0/CoachLoL-Setup-offline-3.0.0.exe).
 
 ## Instalar
 
@@ -28,8 +28,8 @@ El instalador pesa 1–3 MB y baja el resto mientras instala. Sin buena conexió
 
 ## Comprobar la descarga (opcional)
 
-SHA-256 de la 2.11.0:
+SHA-256 de la 3.0.0:
 
-- CoachLoL-Setup.exe: `61b37166748c8bd15dc2d4efb1a5522a3b43567f9ecaadb9af8304f29955c497`
+- CoachLoL-Setup.exe: `1f9823f9f95ca1d4184c6aa3f0342da1067c47323ee9bf3dae9b5c3b6abb0178`
 
 En PowerShell: `Get-FileHash .\CoachLoL-Setup.exe`
