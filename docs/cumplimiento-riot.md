@@ -6,19 +6,19 @@ Lo escribe `npm run auditar-reglas`. No es una aprobación de Riot: es la compro
 
 ## Textos de la app
 
-- 18108 textos revisados en `src/` y `ui/`.
+- 19043 textos revisados en `src/` y `ui/`.
 - Órdenes, picos de poder o tiempos del rival en partida: **0**.
 
 ## Partidas de prueba
 
-- 318 lecturas del banco de escenarios pasadas por la pantalla de partida (opciones, build y superposición).
+- 321 lecturas del banco de escenarios pasadas por la pantalla de partida (opciones, build y superposición).
 - Textos que no cumplen: **0**.
 
 ## Dónde no aplica «sin órdenes en partida», y por qué
 
 - 7 textos: instrucciones para Claude, no texto en pantalla; su respuesta en partida pasa por el mismo filtro.
 - 4 textos: instrucciones para Claude y análisis fuera de la partida.
-- 6 textos: registro, conexión y actualizaciones.
+- 7 textos: registro, conexión y actualizaciones.
 - 5 textos: selección de campeón y datos: antes de la partida.
 - 186 textos: motor interno: sus títulos no salen del proceso principal; a la pantalla llega options.ts (lo comprueba la parte dinámica).
 - 6 textos: revisión después de la partida.
