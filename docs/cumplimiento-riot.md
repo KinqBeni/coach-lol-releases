@@ -6,7 +6,7 @@ Lo escribe `npm run auditar-reglas`. No es una aprobación de Riot: es la compro
 
 ## Textos de la app
 
-- 17684 textos revisados en `src/` y `ui/`.
+- 18108 textos revisados en `src/` y `ui/`.
 - Órdenes, picos de poder o tiempos del rival en partida: **0**.
 
 ## Partidas de prueba
